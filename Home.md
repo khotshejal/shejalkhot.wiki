@@ -16,4 +16,5 @@ Question|Answer|Objective/constraints/function
 8.Should it have storage capacity?|Yes|Function
 9.Should it sense the object?|It should sense the bowl|Function
 10.What other features are expected?|It should have sequence of displaying items|Function
-** 1.2 basic survey and requirements**
+
+ 1.2 basic survey and requirements
