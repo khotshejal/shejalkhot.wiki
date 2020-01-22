@@ -54,7 +54,7 @@ step 1:-prepare a list of design functions
 
 SI.No|functions
 -----|----------
-01|It should have a storage levels 
+01|It should have a storage levels(High,Medium,Low) 
 02|It should sense the bowl 
 03|It should have sequence of displaying items 
 
