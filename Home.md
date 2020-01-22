@@ -2,7 +2,7 @@
 
 **Need Statement**
 
-Annapurna catering service wants food catering bot for wedding function due to shortage of labors
+Annapurna catering service wants food catering bot for wedding function due to shortage of labours.
 
 **1.1 Question and answer**
 
