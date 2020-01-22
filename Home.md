@@ -21,3 +21,26 @@ Question|Answer|Objective/constraints/function
 observation from survey|requirements
 -----------------------|------------
 1.weight of machine|it should be easy to carry
+2.No of operations|The machine should work fine for at least 8 to 10 attempts
+3.Cost|Machine should be built with minimum budget
+4.Materials to be used|Materials used to build,must be non-toxic and light weight
+
+# 1.3 Identifying client's objectives
+step 1:prepare a list of design objectives 
+SI.No|Objectives
+-----|-----------
+01|Machine should be automatic 
+02|machine should be portable 
+03|machine should be hygienic 
+04|machine should be user-friendly 
+
+problem definition version 1.1 :- design of automatic catering-bot machine,which is able to do accurate and hygienic food serving process, it should be portable and user friendly.
+
+# 1.4 Identify constraints
+Step 1:Prepare a list of design constraints
+SI.No|Constraints
+
+
+
+
+  
