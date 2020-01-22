@@ -9,31 +9,31 @@ Question|Answer|Objective/constraints/function
 1.What should be the cost of machine?|4000|constraints
 2.What should be the size of machine?|2.5*2.5*2.5|constraints
 3.Should it be manually operated or automatic?|automatic|objective
-4.How much quantity is to be served?|it should serve the quantity in three levels|Function
+4.How much quantity is to be served?|It should serve the quantity in three levels|Function
 5.Machine should be fixed or portable?|Portable|Objective
 6.Should the machine be user friendly?|Yes|Objective
 7.How long should it work?|3 hours|constraints
-8.Should it have storage capacity?|Yes|Function
+8.Should it have storage levels?|Yes|Function
 9.Should it sense the object?|It should sense the bowl|Function
 10.What other features are expected?|It should have sequence of displaying items|Function
 
- # 1.2 basic survey and requirements
-observation from survey|requirements
+ # 1.2 Basic survey and requirements
+Observation from survey|requirements
 -----------------------|------------
-1.Weight of machine|it should be easy to carry
+1.Weight of machine|It should be easy to carry
 2.No of operations|The machine should work fine for at least 8 to 10 attempts
 3.Cost|Machine should be built with minimum budget
 4.Materials to be used|Materials used to build,must be non-toxic and light weight
 
 # 1.3 Identifying client's objectives
-Step 1:prepare a list of design objectives 
+Step 1:Prepare a list of design objectives 
 
 SI.No|Objectives
 -----|----------
 01|Machine should be automatic 
-02|machine should be portable 
-03|machine should be hygienic 
-04|machine should be user-friendly 
+02|Machine should be portable 
+03|Machine should be hygienic 
+04|Machine should be user-friendly 
 
 Problem definition version 1.1 :- design of automatic catering-bot machine,which is able to do accurate and hygienic food serving process, it should be portable and user friendly.
 
