@@ -7,9 +7,9 @@ Annapurna catering service wants food catering bot for wedding function due to s
 Question|Answer|Objective/constraints/function
 --------------|-----------|------------------------------
 1.What should be the cost of machine?|4000|constraints
-2.what should be the size of machine?|2.5*2.5*2.5|constraints
-3.should it be manually operated or automatic?|automatic|objective
-4.how much quantity is to be served?|it should serve the quantity in three levels|Function
+2.What should be the size of machine?|2.5*2.5*2.5|constraints
+3.Should it be manually operated or automatic?|automatic|objective
+4.How much quantity is to be served?|it should serve the quantity in three levels|Function
 5.Machine should be fixed or portable?|Portable|Objective
 6.Should the machine be user friendly?|Yes|Objective
 7.How long should it work?|3 hours|constraints
@@ -20,13 +20,13 @@ Question|Answer|Objective/constraints/function
  # 1.2 basic survey and requirements
 observation from survey|requirements
 -----------------------|------------
-1.weight of machine|it should be easy to carry
+1.Weight of machine|it should be easy to carry
 2.No of operations|The machine should work fine for at least 8 to 10 attempts
 3.Cost|Machine should be built with minimum budget
 4.Materials to be used|Materials used to build,must be non-toxic and light weight
 
 # 1.3 Identifying client's objectives
-step 1:prepare a list of design objectives 
+Step 1:prepare a list of design objectives 
 
 SI.No|Objectives
 -----|----------
@@ -35,7 +35,7 @@ SI.No|Objectives
 03|machine should be hygienic 
 04|machine should be user-friendly 
 
-problem definition version 1.1 :- design of automatic catering-bot machine,which is able to do accurate and hygienic food serving process, it should be portable and user friendly.
+Problem definition version 1.1 :- design of automatic catering-bot machine,which is able to do accurate and hygienic food serving process, it should be portable and user friendly.
 
 # 1.4 Identify constraints
 Step 1:Prepare a list of design constraints
@@ -54,10 +54,9 @@ step 1:-prepare a list of design functions
 
 SI.No|functions
 -----|----------
-01|it should have a storage levels 
-02|it should sense the bowl 
-03|it should have sequence of displaying items 
-04|
+01|It should have a storage levels 
+02|It should sense the bowl 
+03|It should have sequence of displaying items 
 
 Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,It should be portable and user-friendly.Machine should serve quantity in three levels,budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should indicate bowl and should not do serving in case if object is sensed.
 
