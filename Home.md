@@ -28,7 +28,7 @@ observation from survey|requirements
 # 1.3 Identifying client's objectives
 step 1:prepare a list of design objectives 
 SI.No|Objectives
------|-----------
+-----|----------
 01|Machine should be automatic 
 02|machine should be portable 
 03|machine should be hygienic 
