@@ -47,6 +47,21 @@ SI.No|Constraints
 03|It should be made up of non-toxic materials
 04|Cost of machine should be within Rs.4000
 
+Problem definition version 1.2:Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,It should be portable and user-friendly.Machine should serve quantity in three levels,budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.
+
+# 1.5 Establish functions
+step 1:-prepare a list of design functions 
+
+SI.No|functions
+-----|----------
+01|it should have a storage levels 
+02|it should sense the bowl 
+03|it should have sequence of displaying items 
+04|
+
+Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,It should be portable and user-friendly.Machine should serve quantity in three levels,budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should indicate bowl and should not do serving in case if object is sensed.
+
+
 
 
 
