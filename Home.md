@@ -27,6 +27,7 @@ observation from survey|requirements
 
 # 1.3 Identifying client's objectives
 step 1:prepare a list of design objectives 
+
 SI.No|Objectives
 -----|----------
 01|Machine should be automatic 
@@ -38,6 +39,7 @@ problem definition version 1.1 :- design of automatic catering-bot machine,which
 
 # 1.4 Identify constraints
 Step 1:Prepare a list of design constraints
+
 SI.No|Constraints
 
 
