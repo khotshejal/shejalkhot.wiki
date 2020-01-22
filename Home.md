@@ -4,6 +4,7 @@
 
 Annapurna catering service wants food catering bot for wedding function due to shortage of labors
 
+#1.1Question and answer
 Question|Answer|Objective/constraints/function
 --------------|-----------|------------------------------
 1.What should be the cost of machine?|4000|constraints
