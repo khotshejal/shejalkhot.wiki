@@ -41,6 +41,11 @@ problem definition version 1.1 :- design of automatic catering-bot machine,which
 Step 1:Prepare a list of design constraints
 
 SI.No|Constraints
+-----|-----------
+01|Machine should be less weighted.
+02|Machine should work for 3 HRS continuously
+03|It should be made up of non-toxic materials
+04|Cost of machine should be within Rs.4000
 
 
 
