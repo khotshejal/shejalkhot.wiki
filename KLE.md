@@ -1,4 +1,1 @@
-# Platform Based Development
-**Introduction**
-
-To create such Mechatronic systems we need knowledge related to Mechanical,Computing and Electronics.As a part of Engineering Exploration course you will learn various knowledge and skills related to Mechanical,Computing and Electronics.
+![](https://media1.picsearch.com/is?lCobLYnWWlGkIn_YFj15UQCF5CzYUi5aZ4khs-RKxi8&height=252)
